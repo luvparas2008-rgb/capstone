@@ -1,3 +1,7 @@
+# Deployed to vercel
+
+https://capstone-rho-eight.vercel.app/login
+
 # StreamVault - Advanced Netflix Clone
 
 Production-ready portfolio OTT UI built with React, Vite, Tailwind CSS, React Router, Axios, Framer Motion, React Player, and an optional Express/Mongoose backend.
